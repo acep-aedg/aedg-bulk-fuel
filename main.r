@@ -9,6 +9,12 @@ source(file = 'src/l2_clean_cols.r')
 source(file = 'src/l2_csv_to_geojson.r')
 source(file = 'src/l2_split_delivery_method.r')
 
+if (dir.exists("data/l1")) unlink("data/l1", recursive = TRUE)
+if (dir.exists("data/l2")) unlink("data/l2", recursive = TRUE)
+
+dir.create("data/l1", recursive = TRUE)
+dir.create("data/l2", recursive = TRUE)
+
 xlsx_to_csv(
   input_filepath = 'data/l0/l0_bulk_fuel_survey.xlsx',
   output_filepath = 'data/l1/l1_bulk_fuel_facilities.csv',
