@@ -1,0 +1,296 @@
+global_id,community,name_of_facility,aea_tank_farm_id,uscg_tank_farm_id,ast_id,name,fuel_supplier_name,delivery_method,total_facility_volume_gal,length_ft,width_ft,height_ft,estimated_volume_gal,x,y
+5b2688d6-9004-4346-9f98-318003a04488,Craig,Public works fleet fuel,NA,NA,NA,City of Craig,Craig Petro Marine,Road,1000,NA,NA,NA,NA,-133.139868955,55.4791865440001
+cadbc17d-673a-47cc-ac49-63af4db25102,Hydaburg,Hydaburg fuel station,NA,NA,NA,Hydaburg Cooperative Association,Craig Petro Marine,Road,12032.3822986401,NA,NA,NA,NA,-132.818804742,55.205526724
+7231f539-fb5c-477e-9aa9-50ccbeee75e7,Kasaan,City of Kasaan fuel facility,NA,NA,NA,City of kasaan,Petro Marine,Road,8000,NA,NA,NA,NA,-132.411632225,55.5465803010001
+388b9031-2181-4d1f-bff6-61b14ac1d6fa,Kasaan,City of Kasaan old fuel facility,NA,NA,NA,City of Kasaan,Petro Marine,Road,10000,28,28,1,5864.72768,-132.401946105,55.5408363120001
+5a8e38cb-b7ae-438b-8666-3266509dd0dd,Kasaan,Organized Village of Kasaan Fleet Dispensing Tanks,NA,NA,NA,Organized Village of Kasaan John Eustice,Petro Marine,Road,6870.67988296933,NA,NA,NA,NA,-132.412925082,55.5448084540001
+7f3f455a-8065-47c0-851c-97960571f3c1,Thorne Bay,The Port (Gas Station),NA,NA,NA,Gary Anderson,Petro Marine,Road,7707.14331256585,NA,NA,NA,NA,-132.532573441,55.6881155680001
+a0260f44-035b-4261-b657-6565b37e51aa,Whale Pass,City of Whale Pass Fleet Dispensing,NA,NA,NA,City of Whale Pass,Petro Marine,Road,564.017920248756,NA,NA,NA,NA,-133.121100895,56.114946681
+3bca0988-9ff4-4525-b88d-c2ab2dcd5c37,Metlakatla,Annette Island Gas Station,NA,NA,NA,Roy Winter,Petro Marine,Barge,93040.40295496,NA,NA,NA,NA,-131.563564193,55.1229492850001
+a449a5e0-920f-4a7a-8945-15dcf4c407ca,Metlakatla,Metlakatla Power & Light,NA,NA,NA,Metlakatla Power & Light,Petro Marine,Barge,410000,132,64,2,126390.86592,-131.56012992,55.1213052160001
+04abaa39-17cb-4d32-805f-5d9fa0143ec1,Coffman Cove,R and R Fuels,NA,NA,NA,Ron Rusher,Petro Marine,Road,3451.672168189,20,17,2,5086.7536,-132.829996297,56.0123276850001
+582c0956-4f2d-44a6-81ff-8ea1b9ac7502,Coffman Cove,City of Coffman Cove Fleet Dispensing Tank,NA,NA,NA,City of Coffman Cove,Petro Marine,Road,413.099062682195,NA,NA,NA,NA,-132.827047399,56.0158018450001
+2667efc4-20b0-46ad-b43b-42b63348c9d1,Naukati Bay,Naukati Connection Store,NA,NA,NA,Naukati Connection Store Vanessa,Petro Marine,Road,2257.72407724575,NA,NA,NA,NA,-133.204415449,55.871014657
+02d62b74-82d9-4c04-a470-694c29f9d02a,Whale Pass,Last Chance Gas Station,NA,NA,NA,Ronald Loucks,Petro Marine,Road,5207.35420056334,NA,NA,NA,NA,-133.129434049,56.120948689
+2ac03c9c-b5cb-4fa9-9086-053a20f1e721,Pelican,City of Pelican Bulk Fuel,NA,NA,NA,City of Pelican,Petro Marine,Barge,72000,NA,NA,NA,NA,-136.231077131936,57.9611372768494
+89c90280-d709-4c1e-8c9e-d0a060de44fb,Tenakee Spring,City Of Tenakee Tank Farm,NA,NA,NA,City of Tenakee Springs,Petro Marine,Barge,70000,NA,NA,NA,NA,-135.21952952456,57.7806569472945
+8d30e9a0-6d43-465c-80ab-dad1aa27696a,Ouzinkie,Spruce Island Fuels Tank Farm,NA,NA,NA,Ouzinkie Native Corporation,Petro Marine,Barge,80000,NA,NA,NA,NA,-152.501829764429,57.9209344114955
+5fb51e1d-f804-4af5-aa77-ee0de653e19a,Larsen Bay,City of Larsen Bay Tank Farm,NA,NA,NA,City of Larsen Bay,Crowley,Barge,129694.745723868,NA,NA,NA,NA,-154.000119249066,57.5304573192062
+ceedc623-3ef6-4f21-92f5-1c90ffe6e262,Karluk,Karluk Tribal Council Tank Farm,NA,NA,NA,Karluk Tribal Council,Petro Marine,Barge,50000,96,59.5,6.75,288418.92912,-154.453822856764,57.5677483623574
+14cabbe7-4101-4552-939d-14c100272859,Yakutat,Yakutat AVEC Power Plant Tank Farm,NA,NA,NA,"AVEC Power Plant Tank: Consists of a Bulk storage tank that feeds a smaller Day Tank which sends fuel to the diesel engines. Minimal piping system, no header and does not have a dispenser. Fuel is purchased from Delta Western located in Yakutat.",Delta Western,Road,23300,NA,NA,NA,NA,-139.72397977941,59.5446738104511
+ad2ffd0f-94b5-459f-82ea-454be33798b6,Yakutat,City of Yakutat Fleet Fuel Tanks,NA,NA,NA,John Waldron,Delta Western,Road,1500,NA,NA,NA,NA,-139.723889624381,59.5452457325369
+60efef24-fabf-4555-bf64-355521ab2374,Twin Hills,Twin Hills Village Council Tank Farm,NA,NA,NA,Twin Hills Village Council Tank Farm,Vitus,Barge,56000,NA,NA,NA,NA,-160.283947824591,59.0734900125725
+a8f03a52-1ea6-41eb-b62e-1f68a57e0914,Togiak,AVEC Togiak Tank Farm,NA,NA,NA,Togiak AVEC Tank Farm,Vitus,Barge,360000,124,94,3,261578.82336,-160.378681190558,59.0593928709361
+4bec4cc2-93ac-4a26-9440-1925c2fcaaaf,Togiak,City of Togiak Fleet Dispensing Tank Farm,NA,NA,NA,City of Togiak,Crowley,Barge,70000,90,50,3,100987.02,-160.378345799307,59.0591673189158
+a52f788e-4392-4b89-beae-ffa054a06708,Chignik Lake,Chignik Lake Village Council Tanks,NA,NA,NA,Chignik Lake Village,Trident deliver to Chignik Bay 2 times a year,Barge,15000,NA,NA,NA,NA,-158.701851123227,56.2607838724205
+54da263a-5add-4643-8e26-dce93b88ecc0,Koliganek,New Koliganek Village Tank Farm,NA,NA,NA,New Koliganek Village Council,Vitus,Barge,185000,117,53,3,139160.11356,-157.284249828993,59.7261667607316
+5fa195f8-616d-4364-95cc-fc96d178264c,Ambler,Avec,NA,NA,NA,Avec,NA,Barge,100859,90,41,2,55206.2376,-157.857500994725,67.0879573329045
+402f9a20-90b2-42d5-aaab-e6b5d2f48ff9,Ambler,ARUC,NA,NA,NA,NA,NA,Barge,10000,NA,NA,NA,NA,-157.858587959928,67.086375416319
+7adea068-eaf0-40c3-ab53-ca774f8e6f1b,Ambler,Ambler Fuel Depot- Gasoline,NA,NA,NA,City of Ambler,Everts air,Plane,4000,NA,NA,NA,NA,-157.856703486033,67.0862767777142
+f9326f1a-21e3-4e6f-b979-157e56f297ff,Ambler,Ambler Fuel Depot- Diesel,NA,NA,NA,City Of Ambler,Everts Air,Plane,2200,NA,NA,NA,NA,-157.859218369484,67.0867133547173
+ef81d46e-293b-42f5-83c3-6cc36425cb79,Ambler,Ambler School District,NA,NA,NA,Northwest Arctic Borough School District,Crowley,Barge,59500,NA,NA,NA,NA,-157.85909317579,67.0860268485276
+3b3b3764-7621-4ad5-992c-e0295e5da800,Shungnak,Shungnak Native Store Retail,NA,NA,NA,Native Village Of Shungnak Tribal,Everett’s air brings diesel Crowley barge brings Gasoline,"Barge,Plane",74300,NA,NA,NA,NA,-157.140313877184,66.8873993494818
+41f5ee97-1708-4da8-a801-4ebd27035e18,Shungnak,Shungnak AVEC,NA,NA,NA,AVEC,Everts,Plane,115800,NA,NA,NA,NA,-157.140444279891,66.8878294068881
+60574d29-9e0f-40a4-935f-5ff1bc214f66,Shungnak,Shungnak School District,NA,NA,NA,Northwest Artic Borough School District,Crowley and Everts,"Plane,Barge",30000,NA,NA,NA,NA,-157.137054896199,66.8892515600733
+dfd0b810-27e0-4e16-967b-f1e082b0b8bc,Shungnak,Shungnak Water Treatment Plant,NA,NA,NA,ANTHC,WTP appears to buy fuel from store,"Plane,Barge,Road",5000,NA,NA,NA,NA,-157.141999512824,66.8879020527778
+37cc5f5e-7ac5-41dc-981f-0b9cabd2124e,Kobuk,City of Kobuk Retail Sales,NA,NA,NA,City of Kobuk,Evert’s Air or ALASK AIR FUEL,Plane,16900,NA,NA,NA,NA,-156.887596657674,66.9061396766065
+26d44bde-2918-49dc-99d4-74e9ba33f417,Kobuk,NWAB School District,NA,NA,NA,NWAB School district,Crowley marine,Barge,27200,NA,NA,NA,NA,-156.88651687246,66.9080154734964
+6c3c4edd-a918-44b2-b4bf-d103b867370b,Kiana,Kiana AVEC Tank Farm,NA,NA,NA,AVEC,Crowley Barge,Barge,108000,NA,NA,NA,NA,-160.444218269958,66.967930410642
+4ea07513-9ebd-4a62-a687-796c1fc13657,Kiana,Kiana Co-located Tank Farm,NA,NA,NA,"City Of Kiana (Retail/WTP), School, AVEC",Crowley Marine,Barge,374400,NA,NA,NA,NA,-160.444840542449,66.9683501687682
+f8e3e8ec-00bb-4dea-830a-847752595fd9,Kiana,Kiana Tank Farm- School District,NA,NA,NA,NWB School District,NA,Barge,62231,NA,NA,NA,NA,-160.444261185302,66.9680395484458
+b735007d-c6ac-43ad-a3e6-a7bb7a16d604,Noorvik,Noorvik Tank Farm- Northwest Artctic Borough School District.,NA,NA,NA,NWAB SCHOOL DISTRICT,Crowley and in past VITUSMarine,Barge,99900,NA,NA,NA,NA,-161.039368732285,66.8338692673453
+c01198d6-d375-48ba-b84b-db9d9a65fbdd,Noorvik,Noorvik Tank Farm- City of Noorvik,NA,NA,NA,City of Noorvik,Crowley,Barge,44600,NA,NA,NA,NA,-161.039048579287,66.833730971435
+fc6305ca-0df3-45c1-a089-f3c45e5d5e1d,Noorvik,"Noorvik Co-located Tank Farm- Native store, Morris Trading Post, City of Noovik (WTP), School",NA,NA,NA,Noorvik Community Tank Farm,Crowley,Barge,376000,NA,NA,NA,NA,-161.0388985418,66.8335188240279
+8acac742-0194-4b8a-8176-4ff7f7412a88,Noorvik,Noorvik Tank Farm- Morris Trading Post,NA,NA,NA,Pauline MORRIS,Crowley  marine,Barge,78100,NA,NA,NA,NA,-161.03888199583,66.8338273520061
+c6f32b7c-fc04-4eee-8213-ad1bfb139cd1,Noorvik,AVEC tank farm,NA,NA,NA,AVEC,Crowley barge,Barge,216000,NA,NA,NA,NA,-161.037310694018,66.834074890017
+facdbfae-13cd-435e-ab6a-3c72b775cf1a,Togiak,Togiak Natives Limited Tank Farm,NA,NA,NA,Togiak Natives Limited,Crowley,Barge,327000,180,126,3,508974.5808,-160.378226084323,59.0589880404037
+93b2c979-ad42-4f92-a26b-92640d1f5fd1,Koliganek,Koliganek School Tank Farm,NA,NA,NA,Southwest Regional School District Koliganek School Tank Farm,Vitus,Barge,51000,NA,NA,NA,NA,-157.284881529355,59.7261935825959
+9f60732d-7f97-42fe-ae27-ec45295fb129,Igiugig,Igiugig Tribal Council Tank Farm,NA,NA,NA,Igiugig Village Council,Alaska Air Field,Plane,110400,106,54,3,128455.48944,-155.898482002599,59.3257347846345
+2dde7d29-70fc-4e22-bbd5-ef50f88b3e7d,Igiugig,Igiugig School Tank Farm,NA,NA,NA,Igiugig Tribal Council,Alaska Air Fuel,Plane,6000,42,34,3,32046.54768,-155.919287653094,59.3102511902389
+8536546b-92d7-4ad5-8215-46de4b6230af,Ekwok,AVEC Power Plant,NA,NA,NA,AVEC,Vitus,Barge,50264,100,75,2,112207.8,-157.478203377504,59.3501013829439
+0a1052b7-94a9-4a05-9d02-759d22efd96b,Ekwok,Village of Ekwok Tank Farm,NA,NA,NA,City of Ekwok,Vitus,Barge,57001.493354063,NA,NA,NA,NA,-157.479292196455,59.3463071939421
+f428180a-4254-4a6c-80f6-8bcd56c81a88,Chignik Lagoon,Chignik Lagoon School Tanks,NA,NA,NA,Village of Chignik Lagoon,Crowley Maritime,Barge,25043.1993221733,42,29,2,18222.54672,-158.534043340829,56.3087662795183
+dd59b234-ffce-47db-884a-cd95b9ee9d5c,Chignik Lagoon,Chignik Lagoon Village Tank Farm,NA,NA,NA,Village of Chignik Lagoon,Crowley,Barge,85000,52,50,3,58348.056,-158.534285216918,56.3111494104904
+21ee2e19-79ba-4e98-913d-a36a079562c9,Clark’s Point,City of Clark’s Point,NA,NA,NA,City of Clark’s Point,Crowley,Barge,78000,NA,NA,NA,NA,-158.554556059205,58.8346717026766
+d324a74a-ef7f-4e6e-8bb8-83cf96637345,City of Chignik,City of Chignik Tank Farm,NA,NA,NA,City of Chignik,Trident,Barge,134000,52,70,4,108916.3712,-158.386370136972,56.2953395965647
+5344bb18-fc7b-44ea-83a0-0b3988c8388e,City of Chignik,City of Chignik School Tank Farm,NA,NA,NA,City of Chignik,Crowley,Barge,24000,50,35,2,26181.82,-158.406044619437,56.2937799567144
+03d8e230-b699-4d14-bae2-b84564f34563,Levelock,Levelock Village Council Tank Farm,NA,NA,NA,Levelock Village Council Tank Farm,Vitus,Barge,138000,96,46,3,99101.92896,-156.858652272516,59.1125128757584
+b64a6f05-bda6-49de-9f15-e1b908284b9b,New Stuyahok,AVEC Power Plant Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,216000,142,57,3,181641.98664,-157.324992274651,59.4483481828128
+c911307b-a804-47e0-95ca-2ae42c2e7af1,New Stuyahok,New Stuyahok School,NA,NA,NA,Southwest Region School District,Vitus,Barge,103604,103,57,3,131754.39876,-157.325188928985,59.4486487395848
+d668af79-29e2-4287-8c47-9b76cf283b51,New Stuyahok,New Stuyahok Fuel Company,NA,NA,NA,New Stuyahok Fuel Company,Vitus,Barge,253000,165,57,3,211062.8718,-157.31807414457,59.4511816744315
+c6a1790a-db25-4cad-956f-347b6b8c3f45,Deering,"IRA (Retail), School, IEC (Electric), City/ARUC (WTP)",NA,NA,NA,"IRA (Retail), School, IEC (Electric), City/ARUC (WTP)",Vitus,Barge,242000,NA,NA,NA,NA,-162.738204986046,66.0800992867911
+0da956ba-9eb5-4fa7-b450-b5786a60fb9d,Deering,Deering School District Tank Farm (Tanks 9 & 10),NA,NA,NA,School District,Crowley,Barge,46000,NA,0,NA,NA,-162.72197550259,66.0739876167912
+7e2da0ad-51a5-4615-8d23-d40dfd7a6812,Deering,Ipnatchiaq Electric Company Tank Farm,NA,NA,NA,Ipnatchiaq Electric Company,Crowley,Barge,69400.6425306087,NA,NA,NA,NA,-162.73773774594,66.0797054631546
+bb01c215-d0f0-438d-a62f-d6713cedaa02,Deering,ARUC Washeteria and Water Facility,NA,NA,NA,ARUC,Crowley,Barge,23000,NA,NA,NA,NA,-162.737861462669,66.0798200057911
+e37471b0-5270-4bba-a409-4858067b83ef,Selawik,"Co-located: AVEC, City (WTP), School",NA,NA,NA,"AVEC, City, School",Vitus,Barge,486000,NA,NA,NA,NA,-160.015999015467,66.6066942725335
+110ffec6-b917-46be-93dd-481ef7d060b7,Selawik,NWAB School District,NA,NA,NA,NWAB School district,Crowley,Barge,144000,NA,NA,NA,NA,-160.013749719092,66.6050614302937
+0ebe0454-9cae-4496-898e-682991ca94b6,Selawik,City Washateria and WTP,NA,NA,NA,CITY OF SELEWIK,Crowley,Barge,48000,NA,NA,NA,NA,-160.015490200479,66.6063685805085
+faccbf52-1ac2-4f60-a3af-2ebda502a226,Selawik,Selawik IRA,NA,NA,NA,IRA,Vitus,Barge,246000,NA,NA,NA,NA,-160.014281303959,66.6053457379262
+28ef0575-8098-40f6-a84e-af45de9929db,Noatak,Native Retail Tank Farm,NA,NA,NA,Native Village of Noatak - with assistance from ANICA,Everts,Plane,23550.8032674536,NA,NA,NA,NA,-162.966432736564,67.5708112750576
+0b4b2cb7-8c0e-4e18-90ca-94b61f1bf60d,Noatak,IRA Water Treatment Plant Tank Farm,NA,NA,NA,IRA,Everts,Plane,20904.3464581426,NA,NA,NA,NA,-162.966142485352,67.5706016330209
+86df3579-ab9e-40d1-9f5b-0c19d66f0afc,Noatak,AVEC Tank Farm,NA,NA,NA,AVEC,Everts,Plane,91513,NA,NA,NA,NA,-162.970304826151,67.5681648224495
+294cfd39-92aa-4653-908a-0484d224661b,Kivalina,Native store retail sales,NA,NA,NA,IRA,Crowley/vitus,Barge,128800,NA,NA,NA,NA,-164.533110781421,67.725045678561
+dfe8eab2-7b04-4726-862c-42c7ded71c55,Kivalina,AVEC,NA,NA,NA,AVEC,Vitus,Barge,144900,NA,NA,NA,NA,-164.532587080814,67.7248957151266
+015ea41a-6dbd-4e3c-a73e-a6eedffac6dd,Kivalina,Water Treatment Plant,NA,NA,NA,City of Kivalina,Vitus,Barge,15700,NA,NA,NA,NA,-164.538629652325,67.7264400861262
+4af3329f-e216-44f8-83cc-95b0d3faa9c3,Kivalina,Abandoned old School Tanks.,NA,NA,NA,NWAB,NA,Barge,51102.373649205,NA,NA,NA,NA,-164.533485332077,67.7256485865591
+408ea82f-32f3-44c1-b2d6-47997c3d182c,Kaltag,Kaltag AVEC Tank Farm,NA,NA,NA,Alaska Village Electric Cooperative,Ruby Marine,Barge,119800,134,79,3.5,277160.74652,-158.724001971347,64.3229077403174
+8e23ec40-1fba-41ae-a7f3-47acf0ab3dd9,Kaltag,Kaltag Shared Tank Farm,NA,NA,NA,Shared Ownership: Kaltag Cooperative Industries City of Kaltag Kaltag School (Yukon Koyukuk School District),Ruby Marine,Barge,134140.976835412,85,65,2,82659.746,-158.729666419095,64.3293147725038
+3689e1e6-a23a-4fe4-8468-5384133812a9,Huslia,Huslia AVEC Tank Farm,NA,NA,NA,AVEC,Ruby Marine,Barge,120900,135,51,3,154510.1406,-156.381403938987,65.6963189732657
+27568df4-5fe1-44a6-a6e6-9f8b73607c97,Huslia,Huslia Oil and Gas Tank Farm,NA,NA,NA,Huslia Oil and Gas (City of Huslia),Ruby Marine,Barge,144000,175,65,3,255272.745,-156.382370118305,65.6968697729531
+d61b4a20-30c3-4ea9-b3b2-4bd7a8a0fa6a,Huslia,Huslia School Tank Farm,NA,NA,NA,Yukon Koyukuk School District,Ruby Marine,Barge,31000,NA,NA,NA,NA,-156.388588473346,65.7019787142665
+3f9856e8-56fe-48af-8c2b-3caf5100014d,Ruby,Dineega Fuel Co Tank Farm,NA,NA,NA,Dineega Fuel Company,Ruby Marine,Barge,242000,97.5,50,2.5,91168.8375,-155.489068635879,64.7406732272272
+84e40c7d-0223-4a7c-b9c0-bdb25e094b4b,Ruby,Merriline A. Kangas School Tanks,NA,NA,NA,Yukon Koyukuk School District,Dineega Fuel Co,Road,13000,NA,NA,NA,NA,-155.467160178999,64.7415464789282
+54bb6f81-512f-48ce-9a43-65ddf599861b,Nulato,City Fuel Depot,NA,NA,NA,City of Nulato,Ruby Marine,Barge,146994.506010494,65,50,2,48623.38,-158.101325750601,64.7215604232714
+34083a37-fa68-433d-825b-e7d0be51cdee,Nulato,Nulato AVEC Tanks,NA,NA,NA,AVEC,Ruby Marine,Barge,112655,80,60,3,107719.488,-158.098186993399,64.7213956217851
+786cea01-5fe6-4ce4-b724-97692c2a1d98,Nulato,ANDREW K. DEMOSKI SCHOOL FUEL STORAGE FACILITY,NA,NA,NA,Yukon Koyukuk school district,Ruby Marine,Barge,40000,NA,NA,NA,NA,-158.110222012923,64.7175529448829
+fc862d05-0b00-4abe-b64f-c91f0a2c3544,Holy Cross,Holy Cross Shared Bulk Fuel Facility,NA,NA,NA,City of Holy Cross,Ruby Marine,Barge,194000,100,86,2.5,160831.18,-159.770015306607,62.1968526499413
+95ad3e04-95ad-4acd-8799-69d39f6826ab,Grayling,Shared Tank Farm,NA,NA,NA,HYL Fuel LLC,Ruby Marine,Barge,112000,118,47,2,82973.92784,-160.064545829239,62.9066370534441
+6018287c-3599-491b-b0e7-8fbade665b14,Grayling,Grayling AVEC tanks,NA,NA,NA,AVEC,Ruby Marine,Barge,67016,75,36,2,40394.808,-160.06465212004,62.9070204097851
+87250d0b-8559-4cb2-9b34-56b343a48c79,Holy Cross,Holy Cross School Tank Farm,NA,NA,NA,Iditarod Area School District,Ruby Marine,Barge,27000,50,25,2,18701.3,-159.769612415146,62.2008711845826
+5a52826b-c4eb-414e-a320-9af4ba7862df,Anvik,Deloy Ges Tank Farm,NA,NA,NA,Deloy Ges Native Corp.,Ruby Marine,Barge,97000,60,54,2,48473.7696,-160.206989105048,62.6544293154389
+7e4c1d57-26ad-48c2-9390-eda7ca69de7e,Anvik,Anvik AVEC Tank Farm,NA,NA,NA,AVEC,Ruby Marine,Barge,81000,47,47,2,33048.93736,-160.193969663382,62.6499095885669
+f63439aa-d663-4293-a62a-0f0947c524c6,White Mountain,White Mountain Tank Farm,NA,NA,NA,City of White Mountain,Crowley,Barge,276000,178.08,53.08,3,212128.540694784,-163.41341166161,64.6839031220448
+9470b386-95bb-4a77-b352-4c44435092b5,Allakaket,Allakaket Shared Tank Farm,NA,NA,NA,City of Allakaket,Everts Air,Plane,50000,107,40,2,64033.2512,-152.637162033602,66.5470278791903
+00dddd9d-92ea-40f2-bf38-095a54a531b0,Allakaket,School Tanks,NA,NA,NA,Yukon Koyukuk School District,Ruby Marine,Barge,22000,NA,NA,NA,NA,-152.644172164303,66.5635013869854
+a5d0a3f2-dd00-491b-8ac1-bc3a24c64594,Golovin,Golovin City Tank Farm,NA,NA,NA,City of Golovin,Crowley,Barge,199600,82,72,2,88329.98016,-163.036521760253,64.5429986522865
+90dcb85e-bac4-4962-bf60-6d0dfc9c61e5,Elim,Elim Native Store Tank Farm,NA,NA,NA,Native village of Elim,Crowley,Barge,147400,110,44,3,108617.1504,-162.273007197491,64.6110856690813
+9c0e3243-0aea-4a90-9958-b54569c73458,Elim,Elim School  Tank Farm ( BSSD ),NA,NA,NA,Bering Strait School District,Crowley,Barge,45000,NA,NA,NA,NA,-162.273556558218,64.6107758650931
+c4f15525-43be-4669-a19a-07a2e1cd446d,Elim,Elim City Tank Farm,NA,NA,NA,Ciity of Elim,Crowley,Barge,27000,50,52,2,38898.704,-162.273239964169,64.610895321275
+1210ad06-e919-47b6-8784-f94655c00cf2,Elim,Elim AVEC Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,162000,101,50,2,75553.252,-162.27511235126,64.6097990220983
+a83836ad-ae2b-4c6f-a563-f25d064dd74d,Arctic Village,Shared Tank Farm,NA,NA,NA,Arctic Village Tribal Council,Everts Air Fuel,Plane,35040,78,63,3.5,128657.46348,-145.569928907753,68.1213947775925
+256d4274-d231-4aa6-accc-ee2442cac04b,Teller,Teller Native Fuel Depot Tank Farm,NA,NA,NA,Teller Native Corporation,Crowley,Barge,61000,86,34.5,2.5,55486.7571,-166.362755143063,65.2648272957535
+f61baaff-2fb2-4952-91ba-399b225493bb,Teller,James C. Isabell School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,61432.4206104277,68,40,4,81388.0576,-166.366187952147,65.2644513020312
+e5e82c63-88fa-4902-ac27-d576dfc104a6,Teller,AVEC Power Plant Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,108000,84,45,2.5,70690.914,-166.362809260411,65.2634103010551
+1bdd2ecf-76a3-4e00-94ee-c77e2dd17b83,Shishmaref,AVEC Power Plant Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,169960,90,63,2,84829.0968,-166.072522778714,66.2548950144504
+1d967039-d006-492c-a648-96508ef637db,Wales,AVEC Power Plant,NA,NA,NA,AVEC,Crowley,Barge,71375,63.5,40,2.5,47501.302,-168.090406444921,65.6087015081342
+7a4ed226-9a6f-4587-9e32-a5a4679c50b8,Wales,Native Village of Wales,NA,NA,NA,Native Village of Wales,Crowley,Barge,97500,60,49,2,43985.4576,-168.084445455999,65.6082975685657
+c54c09e9-1563-408d-82e9-01f916e2aec3,Stebbins,AVEC Power Plant Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,410000,139,60.5,3,188722.29882,-162.286354140363,63.5209699798237
+8de8597c-c556-4032-ab74-5c5831eb5209,Shishmaref,Shishmaref School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,54000,NA,NA,NA,NA,-166.073283387655,66.2550709507616
+8db4373d-1884-4ff5-9395-1b51462f6308,Shishmaref,Shishmaref Native Store Tank Farm,NA,NA,NA,Shishmaref Native Store/ANICA,Crowley,Barge,150000,106,55,2.5,109028.579,-166.073188894979,66.2543044212088
+537f895e-9a1f-410c-a27c-1bd27e9a57ce,Wales,Wales School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,48400,48,32,3,34470.23616,-168.086064365666,65.6046964614229
+947101ac-172e-4ae2-a9bc-a2a877092ff4,Stebbins,Tapraq Fuel Company Tank Farm,NA,NA,NA,ANICA/Stebbins Village Corporation/Tapraq Fuel Company,Crowley,Barge,370000,126,55,3.5,181440.0126,-162.287768187916,63.5217464035749
+2c2e1753-16b9-4286-a6af-4ec7a3276849,Saint Michael,Saint Michael School & AVEC Backup gen. Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,90000,NA,NA,NA,NA,-162.029430186527,63.4829794010739
+fb4403dd-1e26-4764-aaf8-fe3f7f8a093c,Koyuk,Koyuk Tank Farm,NA,NA,NA,Koyuk Native Corporation (KNC),Crowley,Barge,432000,98,84,3.5,215528.74224,-161.167888506047,64.9318935676631
+5136413a-c3fc-4674-b8f6-500675c095b0,Mertarvik,Mertarvik Village Council Tank Farm,NA,NA,NA,Mertarvik Village Council,Vitus,Barge,80545.5333056992,130,66,3,192548.5848,-164.509847300145,60.8213425162617
+a2291e5d-e44f-47ae-a0db-3b76daf2499b,Tununak,Tununak Shared Tank Farm,NA,NA,NA,Tununrmiut Rinit Corporation,Vitus,Barge,192600,137,51,2.5,130665.9831,-165.253231158195,60.5872871273279
+1d7a7737-d2c1-40be-80f7-2eedc067398b,Chefornak,Chefornak Shared Tank Farm,NA,NA,NA,Chefarnrmute Inc,Crowley,Barge,286583.474850064,144,90,3,290842.6176,-164.286988900247,60.1602124992028
+4fab4f13-e7dd-49ce-9302-fb1a70508ba0,Eek,Iqfijouaq Company Tank Farm,NA,NA,NA,Iqfijouaq Company,Crowley,Barge,167864.794340394,105,60,1.5,70690.914,-162.032797705289,60.219818091114
+0534b691-8c6f-42e0-9182-8845b4731a12,Eek,Eek AVEC Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,73170,70,60,1,31418.184,-162.030071610682,60.2184244492423
+ac3dcd4a-f3a5-4eac-9731-b2c4312a362c,Eek,Eek School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,54000,NA,NA,NA,NA,-162.024787585067,60.2152804029391
+b6f630ee-4f27-435e-8508-c4c807970062,Eek,Eek Washeteria Tanks,NA,NA,NA,City of Eek,Vitus,Barge,9699.56599177793,NA,NA,NA,NA,-162.022455464133,60.2152610377794
+7b217361-a7e5-4d9a-b8d5-cf7516429a98,Minto,Minto AVEC Tank Farm,NA,NA,NA,AVEC,Crowley or Vitus,Road,53216.1911493201,60,43,3,57899.2248,-149.353951855327,65.1478964071368
+8ed79089-e812-4ee8-ba61-9968e494b36e,Shageluk,AVEC Power Plant Tank Farm,NA,NA,NA,AVEC Dan Allis,Ruby Marine,Barge,51697,55,30,3,37028.574,-159.533204371258,62.6580002206033
+d14dfe1a-439e-473b-8d86-99b6eb15de42,Shageluk,Shageluk School Tank Farm,NA,NA,NA,Iditarod Area School District (IASD),Ruby Marine,Barge,34369.8420151586,68,50,3,76301.304,-159.534243475794,62.6547821146088
+d1e9f445-3a7f-4d9d-a4d8-f1fa7e49b41f,Shageluk,Zho-Tse Tank Farm,NA,NA,NA,Zho-Tse Inc.,Ruby Marine,Barge,33006.7987078908,65,40,3,58348.056,-159.534487450527,62.6550509250343
+c717bdbd-012a-4a13-adf6-d31fce3dd854,Shageluk,Shageluk City Tank Farm,NA,NA,NA,City of Shageluk,Ruby Marine,Barge,11933.9729219301,45,25,3,25246.755,-159.534224154236,62.6571694493813
+783e5523-6ecf-4f39-988c-6ea2dcffaae0,Galena,Galena Airport Complex (City owned) Fleet Tank Farm,NA,NA,NA,City of Galena,Ruby Marine,Barge,47860.5281742724,NA,NA,NA,NA,-156.949583701706,64.740095811618
+a79ae58b-579c-4726-b09c-0bc805d2f5ca,Galena,Galena Backup Generator/Steam Plant Tank Farm,NA,NA,NA,City of Galena,Crowley,"Barge,Road",60000,NA,NA,NA,NA,-156.957291048166,64.7405959200717
+75dbc4e8-1b71-4dff-9b62-8e45d7f4cb93,Galena,City of Galena Power Plant Tank Farm Galena Electric Utility,NA,NA,NA,City of Galena,Ruby Marine,Barge,670000,100,60,4,179532.48,-156.873183678127,64.7440072012936
+56846fd1-bb7a-4608-bd81-0ab653aa075e,Koyukuk,Koyukuk Shared Tank Farm,NA,NA,NA,City of Koyukuk,Ruby Marine,Barge,116996,NA,NA,NA,NA,-157.705777747485,64.8814688390012
+85daef89-1c60-4c95-a541-34a8a8731404,Tuluksak,Tuluksak Tribal Tank Farm,NA,NA,NA,Tuluksak Tribe,Vitus,Barge,14813.6736359168,36,20,3.5,18850.9104,-160.960253497884,61.0989027218719
+affc3b89-83ea-4d69-ba82-f81c89e6624a,Tuluksak,Tuluksak Power Plant Tank Farm,NA,NA,NA,Tuluksak tribal council,Vitus,Barge,12000,NA,NA,NA,NA,-160.963176844625,61.0964057401096
+863593c4-4f74-4b85-a2f7-0c828abe1472,Tuluksak,Tulkisarmute inc tank farm,NA,NA,NA,Tulkisarmute inc,Crowley,Barge,55705.5824045686,NA,NA,NA,NA,-160.967604433762,61.0977667618491
+acb2fc9d-fe14-4b24-af2d-60e650b4fc77,Tuluksak,Tuluksak High School Tank Farm,NA,NA,NA,Yupiit School District,Crowley,Barge,75318.9751019689,89,48,3,95870.34432,-160.958639387164,61.0985357996713
+081ad8e9-a1ee-4a94-9732-b65d2ce86205,Tuluksak,Tuluksak Elementary School Tank Farm,NA,NA,NA,Yupiit School District,Crowley,Barge,49264.8649544946,59,40,2.5,44135.068,-160.956594320516,61.0994248457949
+f6282137-f56a-42c7-97c2-5821d0c10ea4,St. Mary’s,St Mary’s School Tank Farm,NA,NA,NA,St Mary’s City School District,Crowley,Barge,76682.9364071539,NA,NA,NA,NA,-163.180530361713,62.053306828765
+f528a75a-a06d-45c5-aa04-ef924c9fd403,St Mary’s,AVEC Tank Farm,NA,NA,NA,Alaska Village Electric Cooperatvie,Ruby Marine,Barge,414000,192,135,3,581685.2352,-163.171187232169,62.0518722147895
+1461d232-3a0f-4acf-aa2c-3e05f7d59cfa,Fort Yukon,Fort Yukon School Tank Farm,NA,NA,NA,Yukon Flats School District,Crowley,Road,40000,70,48,3,75403.6416,-145.253823381053,66.564255352194
+b79472ff-9327-465c-b6fb-aa69e0f714df,Goodnews Bay,AVEC Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,89524,65,30,2.5,36467.535,-161.588743449807,59.1178062760764
+158e0532-7da5-4657-ab00-285da5362e96,Goodnews Bay,Rocky Mountain School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Road,39336,60,36,3,48473.7696,-161.591998739642,59.1220309579377
+8254a0ae-6c93-4dc1-a50e-f20aaf7dd95e,Goodnews Bay,Mumtram Pikkai Retail Tank Farm,NA,NA,NA,Mumtram Pikkai Inc.,Crowley,Barge,111000,85,55,2.5,87428.5775,-161.582524962874,59.1187951248693
+b6097872-cc5b-4bff-b30a-3211e22621ef,Platinum,Platinum Power Plant Tank Farm,NA,NA,NA,Mark Moyle,Crowley,Road,18742.4939083173,44,32,3.5,36864.00256,-161.818774854915,59.0124687972097
+ff4df5ce-da3d-43a2-b35f-47c684849f81,Platinum,Platinum School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,22254.032065815,45,21,3,21207.2742,-161.817407988765,59.0116906014953
+0b95b12d-5ebb-4c5a-8c2e-e0dcc8dbbe1b,Kipnuk,Kipnuk School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,175000,NA,NA,NA,NA,-164.036074729488,59.940521423847
+24ce21ef-969d-4955-a5f0-cb8091259a50,Kipnuk,Kipnuk Shared Tank Farm,NA,NA,NA,Kipnuk Traditional Council,Vitus or Crowley,Barge,584976,110,106,3,261668.5896,-164.036686767143,59.9409839524882
+8e11de15-048d-4543-9d8e-306395058f8b,Kwigillingok,Kwigillingok Power Company Tanks,NA,NA,NA,Kwigillingok Village Council,Vitus,Barge,66275.3957337637,50,50,3,56103.9,-163.16178153132,59.8770071605829
+038ee6f8-fc1d-4252-aa4c-6201cc4b433d,Kwigillingok,LKSD Kiwgillingok School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,75000,NA,NA,NA,NA,-163.157878855358,59.8776045983714
+8402bcf1-6d98-4e4e-8371-a2293aafbdc0,Kwigillingok,Kwik Inc Marina Tank Farm,NA,NA,NA,Kwigillingok Villagw Council,Vitus,Barge,158256.178521137,125,90,2,168311.7,-163.151834059549,59.8818925939494
+345a0e1e-7008-468f-befb-8a3aa5f78d5a,Kokhanok,Kokhanok Utility Tank Farm,NA,NA,NA,Kokhanok Utility Company,Iliamna Development Corporation,Barge,133000,100,64,3,143625.984,-154.743325888749,59.4409629446133
+2e05e526-8dfc-4a6f-8f3f-f7898b37c313,Buckland,"Community Tank Farm (school, city, IRA retail)",NA,NA,NA,"School, City, Native Village (IRA Retail)",Crowley/Vitus,Barge,414506.602178405,210,120,4,754036.416,-161.132217407552,65.978875936368
+7f92b110-6f65-4201-82b2-d1bb16eaa588,Nelson Lagoon,Nelson Lagoon Enterprises Tank Farm,NA,NA,NA,Nelson Lagoon Village Council/ Nelson Lagoon Enterprises,Crowley,Barge,255000,170,113,2.5,359251.973,-161.177271595374,56.0065943484817
+e9bf77da-658a-4d5a-8d4a-5c62846136b9,Noatak,Noatak Old School Tank Farm,NA,NA,NA,NWAB School District,Everts,Plane,76142.4192335821,NA,NA,NA,NA,-156.788669999997,60.027535599999
+4b4afaf6-9ecb-4cd6-8b39-2ddde815f49b,Noatak,Noatak New School Tank Farm,NA,NA,NA,NWABSD,Everts,Plane,12000,NA,NA,NA,NA,-156.788669999997,60.027535599999
+8a383ca4-43d0-4d4d-8673-f99f841fb983,Ambler,NWABSD Tank Farm 1 (Old Tank),NA,NA,NA,Ambler School,Crowley,Barge,28000,NA,NA,NA,NA,-156.788669999997,60.027535599999
+81e50850-516d-4e8c-89a3-7eb2881b34a1,Ambler,NWABSD Tank Farm 2 (newer facility),NA,NA,NA,NWABSD,crowley,Barge,31500,NA,NA,NA,NA,-156.788669999997,60.027535599999
+0f99cf27-e7d2-4684-8c5f-27cc03d3fd95,Newhalen,INN Electric Coop Tank Farm,NA,NA,NA,INN Electric Coop,Iliamna Development Corporation & Everts Air Fuel,Road,108000,52,35,4,54458.1856,-154.893808492965,59.7201695388325
+7ddae56c-2cbe-4ad7-8306-03f2c58f493f,Kongiganak,Kongiganak Joint Tank Farm,NA,NA,NA,"Qemirtalek Coast Corporation is the majority, Kongiganak Tribal Council and LKSD are sub owners.",Vitus,Barge,346003,122.25,63,3,172839.28473,-162.884729056511,59.9611649618785
+dacf817c-66c0-41e5-8d2e-39eafb8fea08,Iliamna,Iliamna Development Corp Store,NA,NA,NA,Iliamna Development Corporation,Petro Marine,Barge,48000,NA,NA,NA,NA,-154.873796264692,59.756511536031
+e009047c-dcae-4834-b184-d50da242edb2,Newtok,Newtok School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,79544.1523150824,71,41,3,65327.38116,-164.628436877484,60.9367799264864
+2b450fa8-37b9-469c-940e-82892980bcb2,Newtok,Power Company Tank Farm,NA,NA,NA,Ungusraq Power Company,Crowley or Vitus,Barge,50884.8742387091,60,45,3,60592.212,-164.634298043118,60.9419412390682
+72a0605c-2274-4183-8771-8f07cc235098,Iliamna,Iliamna Airport Tank Farm,NA,NA,NA,Iliamna Development Corporation,Petro Marine,Barge,84000,104,52,3.5,141591.28256,-154.901352132013,59.7567627884996
+0a0dae38-d277-46e9-b87d-219d8b0d9219,Sand Point,TDX Sand Point Power Plant Tank Farm,NA,NA,NA,TDX Sand Point Services Inc.,Trident Seafoods Corp.,Road,40000,NA,NA,NA,NA,-160.489796453815,55.3451357463323
+bd9bed6b-2e3d-4849-906a-ecec107dd147,Perryville,Native Village of Perryville Tank Farm,NA,NA,NA,Native Village of Perryville,Crowley,Barge,102000,86,47.5,2,61115.8484,-159.169375626519,55.8985604625719
+92292252-e7e6-47cf-806e-52add2e18ece,Newtok,Newtok Native Corporation Retail Tank Farm,NA,NA,NA,Newtok Native Corporation,Vitus,Barge,42600,100,60,2,89766.24,-164.63346687281,60.9415138977362
+bbabc318-8546-4304-90c3-7a3e432e62f4,Manokotak,Manokotak School Tank Farm,NA,NA,NA,Manokotak Gas & Oil,Vitus,Barge,30000,81,44,3,79981.71984,-159.057503869696,58.9812918908849
+c5a063a2-fc2a-4eb6-b3ac-9fff60534287,Manokotak,Manokotak Corporation Tank Farm,NA,NA,NA,Manokotak Natives Ltd,Vitus,Barge,227996,131,83,3,244007.08188,-159.057947848005,58.9811599531139
+828bcb2b-4b28-4f2d-ae6e-c13c9b2b1e95,Toksook Bay,Toksook Bay AVEC Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,378000,227,100,3,509423.412,-165.109650103703,60.5296545963793
+29f6f54c-ec92-42bf-bda6-0bb7cfee2801,Cold Bay,Frosty Fuels LLC Tank Farm,NA,NA,NA,Aleut Enterprise,Delta Western or Petro Marine,Barge,553514,70,70,4,146618.192,-162.715703783173,55.2015270814549
+5daabbcb-1b5f-4ecc-9ba4-325ee05ee004,King Cove,City of King Cove Tank Farm,NA,NA,NA,City of King Cove,Delta western,Barge,147500,96,50,2.5,89766.24,-162.329103793093,55.0603805066137
+35782f27-922a-4692-bc3d-9ca94284351a,False Pass,City of False Pass Tank Farm,NA,NA,NA,City of False Pass,NA,Barge,60000,NA,NA,NA,NA,-163.410713245548,54.8623671329717
+c322b0af-e9e6-485a-ba8a-427cd8cff57b,South Naknek,South Naknek Bristol Bay Borough Tank Farm,NA,NA,NA,Bristol Bay Borough,Crowley,Barge,27760.2570122435,32,24,3,17235.11808,-157.010392251744,58.7114926906457
+e4c2a34c-ac9e-4f35-929c-bcc3dbd4c0ff,South Naknek,South Naknek Village Council Tank Farm,NA,NA,NA,South Naknek Village Council,Crowley,Barge,17000,NA,NA,NA,NA,-157.010236100128,58.711463842698
+60f954e3-e3ba-43fe-b120-88a23ed9d2b2,Port Heiden,City of Port Heiden Tank Farm,NA,NA,NA,City of Port Heiden,Vitus,Barge,204000,123,46,2.5,105811.9554,-158.665019413604,56.9230278907877
+aaf356aa-8a08-4c58-9835-5d1e42925c4b,Angoon,Angoon Power Plant,NA,NA,NA,Inside Passage Electrical Cooperative,Petro Marine,Barge,60000,46,46,3,47486.34096,-134.586284950667,57.499030600025
+9f48e7c1-5542-4c82-9926-1a801ae9693b,Kake,Kake Power Plant Tank Farm,NA,NA,NA,Inside Passage Electric Cooperative,Petro Marine,Barge,60000,76.5,57.5,2.5,82262.343375,-133.92246207337,56.9632105938163
+3d3f45be-f06f-4766-8efb-4e9e7c6bfb19,Pilot Point,City of Pilot Point Tank Farm,NA,NA,NA,City of Pilot Point,Crowley,Barge,178000,105,46,2.5,90327.279,-157.584661245493,57.5737442449275
+345b4aa9-6394-4347-b390-3f65616fdf08,Kake,Kake Fuel Station Tank Farm,NA,NA,NA,Kake Tribal Corporation,Petro Marine,Barge,192000,140,49.5,3,155520.0108,-133.923923066077,56.9630052203842
+6553ee30-98f7-48d3-86d7-ca8e8109cbef,Old Harbor,AVEC Tank Farm,NA,NA,NA,AVEC,Petro Marine,Barge,39563,68,42,2,42728.73024,-153.303908212253,57.2087831888881
+6b04e43d-0cfb-4256-9d4e-a74f8a0fe8d6,Pilot Point,City of Pilot Point Dispensing/Power Plant Tank Farm,NA,NA,NA,City of Pilot Point,Crowley,Road,30000,51,48,2.5,45780.7824,-157.57537294234,57.5638678386914
+f2093b77-4703-492f-a8af-c9e3ad8cfe73,Old Harbor,City of Old Harbor Tank Farm,NA,NA,NA,City of Old Harbor,Petro Marine,Barge,108000,65,39,4,75852.4728,-153.303514617036,57.2086662091729
+7dcf091e-e4cc-4d08-8133-38b821df3690,Akhiok,City of Akhiok,NA,NA,NA,City of Akhiok,Ocean Beauty Cannery,Barge,36000,NA,NA,NA,NA,-152.411740045453,57.7884704878209
+88df9f9f-c0c7-403f-b4f3-6eaa5221001f,Akutan,City of Akutan Fuel Storage Facility,NA,NA,NA,City of Akutan,Crowley,Barge,80000,NA,NA,NA,NA,-165.777272252097,54.1344415583871
+28b5ba25-3e0d-48b2-834d-c00b88b72c17,Akiachak,Akiachak Shared Tanks,NA,NA,NA,Akiachak Limited Corporation,Vitus,Barge,549000,122.25,93,3,255143.70603,-161.455819300163,60.9113960589225
+9228ce83-5fdc-4a98-b39c-f230666f7a94,Akiak,Akiak school tank farm,NA,NA,NA,Yupiit School District,Crowley,Barge,94800,100,25,3,56103.9,-161.22969625,60.90730142
+1574c391-5b1e-4acd-b2de-a01fbe16bfb2,Akiak,Akiak Fuel Storage Facility,NA,NA,NA,Jointly own by City of Akiak & Kokarmiut Corporation,Crowley,Barge,226000,124,55,3,153051.4392,-161.22042936,60.91378449
+f5530829-3d33-40c7-a176-95da1777c908,Kwethluk,School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley / vitus,Barge,61507.3292404607,NA,NA,NA,NA,-161.42138927,60.80726343
+1ff38880-ab29-4640-a41b-e725241a0a91,Kwethluk,Kwethluk corporation tank farm,NA,NA,NA,Kwethluk inc,Crowley/Vitus,Barge,394500,NA,NA,NA,NA,-161.418821184499,60.8098578096617
+a2b6c852-2b78-4bb3-a352-1dc1d29802ef,Kasigluk,Kasigluk AVEC Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,276516,90,60,3,121184.424,-162.5162772,60.87151681
+f7fbb3e3-db81-40e0-8606-4c18ac1a3d1c,Kasigluk,Kasigluk Inc. Tank Farm,NA,NA,NA,Kasigluk Inc.,Vitus,Barge,261930,108,60,3,145421.3088,-162.5174896,60.8744963
+e25a3ca8-1663-4482-b169-77d46b284351,Nunapitchuk,Nunapitchuk Limited Tank Farm,NA,NA,NA,Nunapitchuk Limited,Vitus,Barge,245000,NA,NA,NA,NA,-162.45037567,60.88932297
+07098d0b-b47c-4c0e-911d-5e67b3c077a5,Nunapitchuk,Nunapitchuk School Tank Farm,NA,NA,NA,City of Nunapitchuk,Viitus/Crowley,Barge,67800,52,34,3,39676.67808,-162.45576597,60.89608302
+144ac6b5-0f70-41fd-a389-179d26325db6,Nunapitchuk,Nunapitchuk Water Treatment and Washeteria Tank,NA,NA,NA,City of Nunapitchuk,Vitus/Crowley,Barge,15000,NA,NA,NA,NA,-162.45733117,60.89715228
+3c9df68d-3988-453c-9d4d-e11f9ea04432,Napakiak,Napakiak Corp. Tank Farm,NA,NA,NA,Napakiak Corp.,Crowley,Barge,106000,NA,NA,NA,NA,-161.97273852,60.69341336
+43e52fcc-4a40-4a0b-8d7b-a9ceeccdf1cf,Port Alsworth,Port Alsworth Power Plant Tank Farm,NA,NA,NA,Tanalian Electric Cooperative,Everts Air Fuel,Plane,63000,50,35,3,39272.73,-154.332534615094,60.1967269834692
+b9d48722-c841-47cf-b3c6-15fb62658890,Pedro Bay,Pedro Bay Tank Farm,NA,NA,NA,Village of Pedro Bay,Everts Air Fuel,Plane,44000,100,40,3,89766.24,-154.101359462509,59.7888837336188
+cda3d05f-ed29-4464-aea0-949a4ca9c615,Egegik,City of Egegik Tank Farm,NA,NA,NA,City of Egegik,Crowley,Barge,129410.231459332,55,45,3,55542.861,-157.375006387984,58.209095318742
+31dc1dd9-85bd-4205-b5df-237fdc6ad537,Atmautluak,Atmautluak Utility and Atmautluak Limited,NA,NA,NA,Shared tank farm owners are: Atmautluak Limited Corp. (Maurice) Atmautluak Utility.    (Rex) LKSD School.             (Melvin),Crowley,Barge,194366.771200795,157,50,2,117444.164,-162.27819184,60.85638979
+07994332-bff2-43ef-9df5-e0276a8b7a3e,Napaskiak,Napaskiak Corporation Tank Farm,NA,NA,NA,Napaskiak Native Corporation,Crowley/Vitus,Barge,187653.069241509,91,60,2,81687.2784,-161.8409519,60.7821283
+abed5323-7b83-4d65-b36a-b79783a480b3,Nightmute,Nightmute Shared Tank Farm,NA,NA,NA,City of Nightmute,Crowley,Barge,158000,96.5,53.5,3,115860.16389,-164.720897755897,60.4787868427402
+7a54b17b-dbf7-4aad-8d7f-e9c242fdbe50,Toksook Bay,Toksook Bay Shared Tank Farm,NA,NA,NA,City of Toksook Bay,Crowley,Barge,309996,148,96.5,3,320510.35992,-161.813668035653,60.805930217386
+5db0e87b-8aa5-467e-a4ff-0b9720fccf98,Gustavus,Gustavus Tank Farm,NA,NA,NA,"Gustavus Dray, Inc.",Petro Marine,Barge,150000,125,60,2.5,140259.75,-135.744758906106,58.4132323645013
+42c3dca3-f938-480e-a09c-5db8390b654c,Oscarville,Oscarville School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,26576.7740975549,75,34,4,76301.304,-161.75607020217,60.7481750854029
+7d32b0c4-5df8-427b-8458-56d1a6a60d75,Tuntutuliak,Tuntutuliak Corporation Tank Farm,NA,NA,NA,Shared ownership with Tuntutuliak Community Services Association (TCSA) and Qinarmiut Corporation,Crowley/Vitus,Barge,195640.044094619,92,82,2,112866.08576,-162.664874962972,60.3385736703562
+0ca2ae5b-10c3-47d0-b2f8-52f2d3c28821,Tuntutuliak,Lewis Angapak Memorial School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,75000,NA,NA,NA,NA,-162.67513634245,60.3430288094858
+268a112a-e5cb-4e4f-95ac-637ab261412c,Quinhagak,School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,Barge,65000,NA,NA,NA,NA,-161.896078940609,59.7518279101938
+d6f8e03b-6865-4e70-a97c-17bc21e38322,Quinhagak,AVEC Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,179957,75,40,1.5,33662.34,-161.910904835831,59.747785112432
+4aff95d6-12b8-4bf0-9e91-5a670c3f934a,Quinhagak,City of Quinhagak Tank Farm,NA,NA,NA,City of Quinhagak,Vitus,Barge,34002,NA,NA,NA,NA,-161.917277946813,59.7455587055022
+ba7e0bfb-1c48-4bcd-b259-452f03c3e0fc,Quinhagak,Qanirtuuq Retail Tank Farm,NA,NA,NA,Qanirtuuq Incorporated Tank Farm,Crowley,Barge,204216,NA,NA,NA,NA,-161.918130366317,59.7456765088042
+d82b1bd1-4c4e-4d79-87ca-4b7bcd376bb6,Marshall,Marshall School Tank Farm,NA,NA,NA,LYSD,Crowley/Vitus,Road,83000,NA,NA,NA,NA,-162.081703925656,61.8773916923089
+e1455fe2-0696-436d-ac49-f8251f887be3,Russian Mission,Russian Mission School Tank Farm,NA,NA,NA,Lower Yukon School District,Ruby marine or Vitus,Barge,120000,NA,NA,NA,NA,-161.325459201039,61.7861211905831
+63fc1265-fb81-4ac1-b01c-a5f18a735ac9,Russian Mission,Russian Mission AVEC Tank Farm,NA,NA,NA,AVEC,Ruby marine,Barge,100876,67,44,4,88210.29184,-161.32508000374,61.7858286202529
+8523a5b6-7fa1-438b-9bd0-2cafd45806e8,Russian Mission,Russian Mission Native Corporation (RMNC) Tank Farm,NA,NA,NA,Russian Mission Native Corporation (RMNC),Crowley,Barge,78708,72,53,4,114182.65728,-161.318810423986,61.78421791183
+c3447640-5798-4096-a61b-f4d951b5f94a,Tanana,Tanana Tank Farm,NA,NA,NA,Community of Tanana,Ruby Marine,Barge,254000,150,105,4,471272.76,-152.076812201913,65.1731021248341
+9ba7b3da-212e-4d4c-85f6-c376515cea78,Aniak,Aniak Light and Power Tanks,NA,NA,NA,Aniak Light and Power,Crowley/lowest bidder,Barge,234500,210,60,5,471272.76,-159.534361341032,61.5810622189133
+c25e9a96-fac6-4888-8d13-cc57eb3409f7,Aniak,Aniak School Tank Farm,NA,NA,NA,Kuspuk School District,Virus/Crowley,Barge,60000,NA,NA,NA,NA,-159.550732925682,61.5807344523337
+149ac31a-1309-416d-95c9-5203ef408fdc,Stony River,Kuspuk School District Tank Farm,NA,NA,NA,Kuspuk School District,Crowley/Vitus,Barge,20000,NA,NA,NA,NA,-156.588497672619,61.7861334552547
+4257d5e1-a1f9-4b47-8c0a-3490da2a9115,Stony River,Stony River MKEC Tank Farm,NA,NA,NA,Middle Kuskokwim Electrical Coop,Vitus/Crowley,Barge,21000,NA,NA,NA,NA,-156.586309570962,61.7891558613103
+18bb0fcf-9db7-47f3-9ca4-a3a2ea3e3026,Chuathbaluk,Chuathbaluk MKEC,NA,NA,NA,Shared ownership (MKEC & City),Crowley/vitus,Barge,64000,NA,NA,NA,NA,-159.241979720758,61.5710321296883
+840fb914-3c65-4dec-b4d2-0d82ff99850c,Chuathbaluk,KSD Tank,NA,NA,NA,Kuspuk School District,Vitus/Crowley,Barge,20000,NA,NA,NA,NA,-159.249100903603,61.5731687763232
+0dd5b804-691f-4a17-aaad-1330973695cf,Crooked Creek,KSD Tank,NA,NA,NA,Kuspuk School Dsitrict,Crowley/Vitus,Barge,20000,NA,NA,NA,NA,-158.138238406095,61.8637768378337
+c7edb6f9-7c2c-4a5c-862b-6ee1aa904fef,Crooked Creek,Thomas Trading Post,NA,NA,NA,Thomas Trading Post/Denny Thomas,Vitus/crowley,Barge,60000,NA,NA,NA,NA,-158.112975941336,61.8691437254065
+9796e0ec-141e-4a62-b94c-4ea3abe44c01,Crooked Creek,MKEC Tanks,NA,NA,NA,Middle Kuskokwim Electrical Coop,Vitus/Crowley,Barge,46000,NA,NA,NA,NA,-158.137240343025,61.8606975480432
+b6a903a1-2e04-43e0-a0b6-56a2ce030a96,Marshall,City/Maserculiq Retail Tank Farm,NA,NA,NA,Maserculiq Incorporated (Marshall Enterprises),Crowley,Barge,123418,107,40,2.5,80041.564,-162.08495669082,61.8779026950357
+b45d2f4e-3836-4024-858f-1a1a94d495f8,Marshall,Marshall AVEC Tank Farm,NA,NA,NA,AVEC,Vitus,Barge,145026,89,47,2,62582.03032,-162.085104044678,61.8782070419396
+ef90346f-7a6e-4c36-9195-ce49579d0114,Red Devil,Red Devil School Tank Farm,NA,NA,NA,Kuspuk school district,Vitus/crowley,Barge,12000,NA,NA,NA,NA,-157.335590741486,61.7830559323691
+d5083e4b-fba4-4ce6-a562-c7bf29b7d765,Red Devil,Red Devil MKEC Tank Farm,NA,NA,NA,MKEC,Crowley/Vitus,Barge,48235,72,45,3,72710.6544,-157.339186289845,61.782912224894
+85629eef-8426-4150-b49e-d407cbcc773d,Sleetmute,Hill Enterprises Fuel Tank Farm,NA,NA,NA,Henry Hill,Crowley,Barge,39502,66,48,4,94793.14944,-157.171474165811,61.7019236602905
+02364297-a987-413c-bb66-943ae0ec78f9,Sleetmute,Sleetmute MKEC Tank Farm,NA,NA,NA,Middle Kuskokwim Electric Coop,Vitus,Barge,47000,NA,NA,NA,NA,-157.172303107593,61.7017606735117
+33b8558e-eea8-4ed8-8582-b1b86c5fc8df,Sleetmute,Sleetmute School Tank Farm,NA,NA,NA,KSD,Vitus/Crowley,Barge,20000,NA,NA,NA,NA,-157.170808411237,61.7025178129295
+3abb254d-7a7f-48cb-ae32-780fc00d0350,Chevak,Chevak AVEC Tank Farm,NA,NA,NA,Alaska Village Electric Cooperative,AVEC,Barge,310000,61,108,3,147844.99728,-161.813585655559,60.8057372209435
+8b6664f9-5e58-4561-8803-d5ac09514722,Hooper Bay,Hooper Bay School Tank Farm,NA,NA,NA,State of Alaska Department of Education & Early Development Education Facility Support,Vitas (Maybe),"Barge,Road",156397.469135645,NA,NA,NA,NA,-161.813784821231,60.8056370977407
+ab147c99-07c5-445d-8f4f-12c19be1f0c1,Hooper Bay,Hooper Bay Water Treatment Plant and Washeteria Oil Storage Tank Farm,NA,NA,NA,City of Hooper Bay,ARUC,Barge,59035.6048083955,NA,NA,NA,NA,-161.813732909803,60.8056965489202
+685a8870-65f1-48a4-8fed-5b0aec2be775,Hughes,City of Hughes Tank Farm,NA,NA,NA,City of Hughes,Ruby Marine,Barge,102000,NA,NA,NA,NA,-154.258768335128,66.0459264228735
+a713bff4-c0de-415b-b9b3-f32776eac803,Hughes,Hughes School Tank Farm,NA,NA,NA,Yukon-Koyukuk School District 907-374-9439,Ruby Marine,Barge,12000,NA,NA,NA,NA,-154.257225414307,66.0455752640549
+cb430e53-05a7-45d2-8aeb-146d067d9ff9,Shaktoolik,Shaktoolik School Tank,NA,NA,NA,Bering Strait School District,Crowley,Barge,53500,NA,NA,NA,NA,-161.193962646798,64.3535794783983
+5f93dc4c-fba9-4ac8-a012-5b843ec0462a,Shaktoolik,Shaktoolik AVEC Tank Farm,NA,NA,NA,AVEC,Crowley,Barge,98327,64,46.5,3,66786.08256,-161.187824746744,64.350220304974
+0838d1e3-fdfc-41c9-820c-50ff86ab4b1b,Shaktoolik,Shaktoolik Shared Tank Farm,NA,NA,NA,Shaktoolik Native Corporation,Crowley,Barge,178996,165,70,4,345600.024,-161.187928245267,64.3502566239776
+17d14b1f-311c-4077-80c5-58987647fe59,Wainwright,Wainwright Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,908000,170,149,4,757926.2864,-160.01079013003,70.6397097797901
+5b537d24-46fd-44d6-ba89-00991f20d3e9,Wainwright,Wainwright Power Plant Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,500000,135,106,3,321138.7236,-160.022432532612,70.64223361852
+6ad40856-499c-4d6e-9b8b-2ab7a0c97e95,McGrath,City of McGrath Tank Farm,NA,NA,NA,City of McGrath,Crowley,Barge,47700,80,40,5,119688.32,-155.59305183,62.95688562
+1233cc99-1b48-4f53-adfa-dbf9f3ae7924,Takotna,Takotna Community Association Tank Farm,NA,NA,NA,Takotna,Crowley,Road,82000,NA,NA,NA,NA,-156.05979341,62.98801791
+a16a3008-3dd6-4b12-8389-359d8a330e5f,Takotna,Takotna City Tank Farm,NA,NA,NA,Takotna Community Association,Crowley,"Barge,Road",125000,NA,NA,NA,NA,-155.66738233,62.86523494
+ab3f01fe-828a-4ab7-b37d-d2030f106ded,Atqasuk,Atqasuk Retail Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Ice_Road,603220.62401743,170,160,4,813880.576,-157.418254162395,70.4777291884796
+ed81e852-7478-4f40-a0d8-54fa4e098b62,Atqasuk,Power Plant Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Ice_Road,87500,78,60,3,105026.5008,-157.425946172208,70.4833817055682
+b3eb88b1-f61b-4d09-851f-93ac84f33037,Emmonak,School Tank Farm,NA,NA,NA,Lower Yukon School District,Vitus/Crowley,Barge,103000,NA,NA,NA,NA,-161.8323513,60.789713
+3aca8637-ed74-4c10-a40d-6dc7ac2ce7d7,Emmonak,AVEC,NA,NA,NA,AVEC,Vitus,Barge,560000,122,90,2.5,205340.274,-164.53197665,62.77732693
+8c35f704-bbb2-492c-bb5a-fc16f78c3e3a,Emmonak,Retail and City Tank Farm,NA,NA,NA,Emmonak Corporation,Vitus/Crowley,Barge,410000,224,75,2.5,314181.84,-164.52218577,62.77526929
+090017cb-ecd3-444c-9a53-de269d431afa,Kotlik,Kotlik Shared Tank Farm,NA,NA,NA,Kotlik Yupik Corp,Crowley/Vitus,Barge,444000,92,92,2.5,158287.8032,-163.52863525,63.03715977
+65194f4f-71c3-46aa-ac14-1958db94050f,Alakanuk,Alakanuk Water Treatment Plant,NA,NA,NA,City of Alakanuk,Crowley/Vitus,Barge,40000,37,34,2.5,23526.2354,-164.6537397,62.6835872
+d40853f4-9450-4475-a179-0d098bccebb4,Pilot Station,Pilot Station AVEC Tank Farm,NA,NA,NA,Alaska Village Electric Cooperative,Unknown,Barge,216000,147,47,2,103365.82536,-162.882528305011,61.9374968634931
+ec395fad-7f26-4df6-8f5b-b78faa83d680,Mekoryuk,Mekoryuk Shared Tank Farm,NA,NA,NA,Alaska Village Electric Cooperative,Vitus or Crowley,Barge,108000,101,58,3,131462.65848,-166.197052001998,60.3890945763201
+90c60405-57cb-4ecf-a99b-f48d2c795b78,Mekoryuk,Mekoryuk LKSD School Tank Farm,NA,NA,NA,Lower Kuskokwim School District,Crowley,"Barge,Road",56500,NA,NA,NA,NA,-166.195884827389,60.3885380478857
+52635464-d409-46d6-8916-0ed6891c003c,Alakanuk,Alakanuk School Tank Farm,NA,NA,NA,Lower Yukon School District,Vitus/Crowley,Barge,103000,NA,NA,NA,NA,-164.6537532,62.6835891
+2a7ce194-051b-476a-a28f-a5f3e6a0bff0,Alakanuk,Retail Tank Farm,NA,NA,NA,Alakanuk Native Corp,Vitus,Barge,356000,139,60,3,187162.6104,-164.63072223,62.68624978
+7ee50cd9-32e8-479a-bb4b-2d3cadec3802,Nunam Iqua,Nunam Iqua School Tank Farm,NA,NA,NA,Lower Yukon School District,Crowley/Vitus,Barge,41480.547040653,NA,NA,NA,NA,-164.851459224751,62.526708269056
+ec94ef61-70dd-4f16-996d-719e479322c6,Nunam Iqua,Nunam Iqua Shared Tank Farm,NA,NA,NA,Swan Lake Corporation,Crowley/Vitus,Barge,192000,93,49,3,102266.18892,-164.850690952922,62.5322872984844
+d2c630c2-4ca7-4672-82b3-a5d502516563,Mekoryuk,NIMA Store & City Shared Tank Farm,NA,NA,NA,NIMA Store Inc.,Vitus,Barge,180000,171,85,3,326188.0746,-166.19756698604,60.3890097570609
+3021c4e1-2b75-40fa-ab8c-a08fcbb2351f,Brevig Mission,City of Brevig Mission Tank Farm,NA,NA,NA,City of Brevig Mission,Crowley,Barge,6000,NA,NA,NA,NA,-166.487529738046,65.3333934220289
+63ae3de3-deac-48ad-9f8d-5ba3bfe8c012,Brevig Mission,Brevig Mission Corporation Tank Farm,NA,NA,NA,City of Brevig Mission,Crowley,Barge,195429.804290836,99,82,3,182180.58408,-166.485152514806,65.3321627341822
+8808424a-bf99-43a9-80ad-88091902735d,Brevig Mission,Brevig Mission AVEC Tank Farm,NA,NA,NA,City of Brevig Mission,Vitus,Barge,135000,99,82,3,182180.58408,-166.485474506066,65.3322462101009
+000ef1c6-635d-4c4d-8028-00ba75b65629,Point Hope,Point Hope Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,1250000,256,196,5,1876712.8576,-166.74024207533,68.3466386888813
+89c93b39-04b7-41be-816f-806674c8ddc1,Brevig Mission,Brevig Mission Water Plant,NA,NA,NA,City of Brevig Mission,Crowley,Barge,32053.1787894339,NA,NA,NA,NA,-166.485493812064,65.3336621189543
+5b299c6c-a333-4b02-8238-957f5ba2b3b6,Brevig Mission,Brevig Mission School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,54014.1083052477,NA,NA,NA,NA,-166.48792400068,65.3330447596348
+47e62bfe-83da-4b9e-b854-1ce59bd1d8ef,Point Lay,Point Lay Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,798000,250,100,5,935065,-163.006189875456,69.7415504046436
+52f5b60a-dfdf-407c-a9e1-2266c288b6d1,Point Hope,Point Hope Fuel Station Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,12000,40,85,4,101735.072,-166.728968560814,68.3499369330476
+f9b861fe-3961-4dc8-8e21-2f449ecc7823,Brevig Mission,Brevig Mission Head Start Program Tank,NA,NA,NA,"Kawerak, Inc.",Crowley,Barge,5000,NA,NA,NA,NA,-166.487679574794,65.3333998192712
+693dde39-04dc-495a-a358-8550531244f9,Kaktovik,Kaktovik Dispensing Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,10000,45,45,3,45444.159,-148.4475182,70.1999207
+5a941ae9-448d-475b-bd10-9bf3b1d352df,Kaktovik,Bulk Fuel Tank Farm,NA,NA,NA,North Slope Borough,Crowley,Barge,1010000,330,150,4,1481142.96,-148.44754094,70.19976509
+9c9ddb8b-c908-46c3-878f-7fb31f255682,Nuiqsut,Power Plant Tank Farm,NA,NA,NA,North Slope Borough,Colville,Ice_Road,160000,80,80,3,143625.984,-150.99668473,70.22026947
+cd2c3bc8-8891-43cc-8077-070bb6f64f2b,Nuiqsut,Nuiqsut Bulk Fuel Tank Farm,NA,NA,NA,North Slope Borough,Colville,"Ice_Road,Plane",468000,120,150,5,673246.8,-150.999003860046,70.2137526423288
+6ce6a783-370d-4496-9b7b-218962530e85,Mountain Village,Shared Tank Farm,NA,NA,NA,Azachorok Corporation,Vitus/Crowley,Barge,248200,141,149,3,471474.73404,-163.72640876,62.08887077
+a5995710-9ec5-4679-88e1-60ad9067969e,Mountain Village,Mountain Village School Tank Farm,NA,NA,NA,Lower Yukon School District,Visit or Crowley,Barge,164000,NA,NA,NA,NA,-163.72801679,62.0896267
+5f3f6db1-1e43-40c6-869b-37654b1f4119,Chevak,Chevak School Tank Farm,NA,NA,NA,Kashunamiut School District - Chevak,Crowley before but using different company now.,Barge,114973.731125708,80,58,1,34709.6128,-161.813534939841,60.8055636850259
+371a427d-daee-4915-ae14-46699afb1fcd,Nikolai,Nikolai City Tank Farm,NA,NA,NA,City of Nikolai,Everts Air,Plane,117000,120,140,3,377018.208,-154.36958331,63.01398186
+b15eede6-5301-4bf1-843c-d07a5989b9e1,Anaktuvak Pass,AKP Tank Farm,NA,NA,NA,North Slope Borough,Everts Air Fuel,Plane,194000,100,100,4,299220.8,-151.741813947677,68.1367808279336
+9e2bd2f4-1aa5-467f-a87e-2acb7c83f7a0,Savoonga,Savoonga City Bulk Fuel Tank Farm,NA,NA,NA,City of Savoonga,Crowley,Barge,303000,100,100,3,224415.6,-170.47577967,63.69468391
+6522683c-ff8e-4ecf-a8ff-cc400e7ed43a,Savoonga,Savoonga School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,84000,70,70,3,109963.644,-170.49055497,63.6927291
+817745ef-7cc8-4782-9a1a-5babcbdc5af2,Birch Creek,Birch Creek Tribal Council (Power and Heat),NA,NA,NA,Birch Creek Tribal Council,Everts,Road,6000,NA,NA,NA,NA,-145.818948643418,66.2633532426006
+348572e6-8310-4a2e-8b0c-46a9d3d63e73,Birch Creek,Birch Creek Tribal Council Airport Tank,NA,NA,NA,Birch Creek Tribal Council Airport Tank,Everts,Plane,6000,40,20,2,11968.832,-145.818505911292,66.2688363483793
+a010fed4-d3a1-4154-ab91-4f67c153fb88,Chalkyitsik,Corporation gasoline retail,NA,NA,NA,Chalkyitsik Native Corporation Store,Everts,Plane,979381.86739195,NA,NA,NA,NA,-143.721740059688,66.6536781471843
+c05b405a-d26e-4bee-be6e-f191ad4f2d6d,Gambell,AVEC,NA,NA,NA,Gambell City,Crowley,Barge,231831,125,125,3,350649.375,-171.71123558,63.77720517
+8a1ca611-5ccb-43c4-ae5c-d560c2c22baf,Gambell,Gambell School Tank Farm,NA,NA,NA,Bering Strait School District,Crowley,Barge,40722.0938419602,75,75,3,126233.775,-171.71483465,63.77645872
+b2a9575f-ddb0-4966-b858-f760174468ab,Chevak,Chevak Traditional Council (Store) Tank Farm,NA,NA,NA,Chevak Traditional Council Wayne Hill Store,Crowley,Barge,91000,70,50,2.7,70690.914,-165.591562154209,61.5251171070256
+19f046e5-e570-4d9b-858d-9e3910a30bfd,Chevak,Chevak Corporation Tank Farm,NA,NA,NA,Chevak Company Corporation,Crowley,Barge,406000,140,61,3,191650.9224,-165.591940859229,61.5250811267781
+9da8af12-5e11-4f9e-aea7-b689c917bd38,Pilot Station,Pilot Station Native Store Tank Farm,NA,NA,NA,Pilot Station Native Store,Ruby Marine,Barge,221000,112,112,3,281506.92864,-162.889502915453,61.937759516056
+12bcc138-d3f3-4f82-b37b-c49d2a2f7407,Hooper Bay,Hooper Bay AVEC Tank Farm,NA,NA,NA,AVEC,AVEC,Barge,213240,126,74,3,209245.10544,-166.102444155397,61.5307124032605
+1b463eaf-f975-48e4-be66-50bf02e09612,Pilot Station,Pilot Station City Tank Farm,NA,NA,NA,ANCSA Village Corporation/City of Pilot Station,Crowley/Vitus,Barge,45000,72,48,2.5,64631.6928,-162.883374514453,61.9365594017362
+98ea5b02-39f1-44e9-85e9-92099d00c262,Pilot Station,Pilot Station School Tank Farm,NA,NA,NA,LYSD John Polty,Vitus/Crowley,Barge,63980.782828218304,NA,NA,NA,NA,-162.890605343957,61.935966188835
+a021bd1f-3715-4204-b7be-430eae5c1785,Kalskag,Lower Elementary School Tank Farm,NA,NA,NA,Kuspuk School District,Crowley/Vitus,Barge,21000,NA,NA,NA,NA,-160.361343544433,61.5122885104848
+ec464ecc-654c-4135-b24a-cf817e62a786,Kalskag,Old Upper Elementray School Tank Farm,NA,NA,NA,Kuspuk School District,Crowley/Vitus,Barge,16000,NA,NA,NA,NA,-160.312513242545,61.5376632944781
+76a47906-f461-4ea6-9555-b6207384972d,Kalskag,George Morgan High School Tank Farm,NA,NA,NA,Kuspuk School District,Crowley/Vitus,Barge,28000,NA,NA,NA,NA,-160.346992113657,61.5328920582226
+691a98a8-6cee-490c-841c-23d2ad66dee0,Kalskag,Kalskag City Tank Farm,NA,NA,NA,City of Upper Kalskag,Crowley/Vitus,Barge,206000,78.5,80,2.5,117444.164,-160.348428145839,61.5262086336166
+ed49be05-58a2-4c2b-a218-ec75eb8cef7b,Kalskag,Kalskag Morgan's Fuel Tank Farm,NA,NA,NA,Morgans Fuel (Gas Stations),Vitus,Barge,145000,75,100,2.5,140259.75,-160.348633384922,61.526003719582
+018e99a3-40a8-4757-b4be-2ab4af1c80a9,Kalskag,AVEC Tank Farm,NA,NA,NA,Lucy Jordan,Lucy Jordanitus,Barge,189000,150,66,2.5,185142.87,-160.347894806976,61.5267456735407
+6d6bba8c-a736-4573-bf92-20d6aaf807f5,Chalkyitsik,Chalkyitsik village council & school,NA,NA,NA,Collocated Chalkyitsik village council & school,Everts,Plane,73300.2976823286,NA,NA,3,NA,-143.728688657418,66.6500846157471
+0f2db78a-4d19-450d-b1da-9fadaa8ce346,Saint Michael,ARUC WTP Tanks and City Fleet Tank,NA,NA,NA,City of Saint Michael/ARUC,Crowley,Barge,25000,NA,NA,NA,NA,-162.040707702428,63.4783445989814
+0adb19f9-2e6f-458c-93db-14bb92c2f732,Diomede,Diomede Tank Farm,NA,NA,NA,City of Diomede,Crowley,Barge,138000,44,44,4.5,65170.29024,-168.95050280338901,65.7593502169191
