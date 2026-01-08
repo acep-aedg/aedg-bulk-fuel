@@ -2,10 +2,12 @@ library(tidyverse)
 library(readxl)
 library(janitor)
 library(sf)
+library(assertr)
 
 source(file = 'src/l1_xlsx_to_csv.r')
 source(file = 'src/l2_clean_cols.r')
 source(file = 'src/l2_csv_to_geojson.r')
+source(file = 'src/l2_split_delivery_method.r')
 
 xlsx_to_csv(
   input_filepath = 'data/l0/l0_bulk_fuel_survey.xlsx',
@@ -21,7 +23,12 @@ xlsx_to_csv(
 
 clean_cols(
   input_filepath = 'data/l1/l1_bulk_fuel_facilities.csv',
-  output_filepath = 'data/l2/l2_bulk_fuel_facilities.csv'
+  output_filepath = 'data/l2/l2a_bulk_fuel_facilities.csv'
+)
+
+split_delivery_method(
+  input_filepath = 'data/l2/l2a_bulk_fuel_facilities.csv',
+  output_filepath = 'data/l2/l2b_bulk_fuel_facilities.csv'
 )
 
 clean_cols(
@@ -30,6 +37,6 @@ clean_cols(
 )
 
 csv_to_geojson(
-  input_filepath = 'data/l2/l2_bulk_fuel_facilities.csv',
-  output_filepath = 'data/l2/l2_bulk_fuel_facilities.geojson'
+  input_filepath = 'data/l2/l2b_bulk_fuel_facilities.csv',
+  output_filepath = 'data/l2/l2b_bulk_fuel_facilities.geojson'
 )
